@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta property="og:title" content="𛃤ーのHP">
+		<meta property="og:description" content="ほーむぺーじ。">
+		<meta property="og:type" content="website">
+		<meta name="description" content="ほーむぺーじ。">
+		<title>𛃤ーのHP - 404 Not Found</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&family=Manrope&family=Noto+Serif+Hentaigana&display=swap">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.59.0/dist/tabler-icons.min.css">
+		<link rel="icon" href="/static/img/yu-.avif">
+		<script src="/static/js/background.js" defer></script>
+		<script defer>
+			const msgList = [
+				"TELL ME ABOUT PAGE 418",
+				"Listen to \"Umi no Yeah!!\" — IT'LL BLOW YOU AWAY!",
+				"PHP? Python? Rust? No, only HTML.",
+				"Playing rhythm games kills my fingers...",
+				"Fish, fish, fish!",
+				"Try command to `code .`",
+				"I don't know akebono 2-1-1.",
+				"I've never been to kasumigaseki 1-1-1.",
+				"My browser history? It's just `about:blank` all the way down.",
+
+				"500: Internal Brain Error.",
+				"429: Too Many Requests from my boss.",
+				"301: Moved Permanently to the bed.",
+				"503: Service Unavailable until coffee.",
+
+				"It works on my machine. ¯\\_(ツ)_/¯",
+				"`git push --force` is a love language.",
+				"There are 10 types of people in this world.",
+				"`sudo rm -rf /` — don't actually try this.",
+				"Have you tried turning it off and on again?",
+				"CSS is awesome. (The box won't fit though.)",
+				"`undefined` is not a function... again.",
+				"TODO: write better TODOs.",
+				"Tabs vs Spaces: the eternal war.",
+				"Semicolons; are; optional; sometimes;",
+				"Why do programmers prefer dark mode? Light attracts bugs.",
+				"Commit message: \"fixed stuff\"",
+
+				"My sleep schedule is a suggestion.",
+				"I came here to code, not to think.",
+				"Deadlines are just spicy suggestions.",
+				"Caffeine levels: critically low.",
+				"I'll fix it tomorrow. Probably.",
+				"Stack Overflow is my co-pilot.",
+
+				"The cake is a lie.",
+				"Somewhere, a semicolon is missing.",
+				"You are not prepared for page 419.",
+				"The fish knows. The fish always knows.",
+				"Hello, world. Goodbye, sanity.",
+				"In the end, we are all just `<div>`s.",
+
+				"This message is randomly chosen. Lucky you.",
+				"You've seen this message before. Or have you?",
+				"Refresh for another useless message."
+			];
+
+			document.addEventListener("DOMContentLoaded",() => {
+				const el = document.querySelector(".error-msg");
+				if(el) {
+					const randomMsg = msgList[Math.floor(Math.random() * msgList.length)];
+					el.textContent = randomMsg;
+				}
+			});
+		</script>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<div class="inner">
+					<a href="/" class="logo">𛃤ーのHP</a>
+					<nav class="nav">
+						<a href="/">Home</a>
+						<a href="/item">Item</a>
+						<a href="/explore">Explore</a>
+						<a href="/link">Link</a>
+						<a href="/contact">Contact</a>
+					</nav>
+				</div>
+			</header>
+			<h1>404 Not Found...</h1>
+			<p>Hey bro?! Go back home!!</p>
+			<strong class="error-msg"></strong>
+		</div>
+	</body>
+</html>
